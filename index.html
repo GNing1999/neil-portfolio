@@ -3,13 +3,12 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>高宁 Neil · 作品集</title>
 <meta name="description" content="高宁（Neil），短视频拍摄剪辑，近4年摄影摄像经验，深圳宝安，期望10–15K。" />
 <style>
-  :root{--bg:#fff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--faint:#86868b;--line:#d2d2d7;--link:#0066cc}
-  @media (prefers-color-scheme:dark){:root{--bg:#000;--bg-alt:#161617;--ink:#f5f5f7;--muted:#a1a1a6;--line:#424245;--link:#2997ff}}
+  :root{--bg:#f3ead9;--bg-alt:#eadfc8;--ink:#241d12;--muted:#6b5d49;--faint:#8a7a63;--line:#d8c9ab;--link:#9a3d63;--dark:#211a12;--pink:#ff7eb6;--lime:#c8ff3d}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -64,18 +63,47 @@
     .player{border-radius:14px}.play .disc{width:64px;height:64px}
     .resume{padding:72px 0 64px}.resume-grid{grid-template-columns:1fr;gap:56px}
   }
+
+  .capsule-nav{position:sticky;top:16px;z-index:10;display:flex;justify-content:center;gap:8px;margin:16px auto 0;width:fit-content;max-width:calc(100vw - 32px);padding:8px;border:1px solid var(--line);border-radius:999px;background:rgba(243,234,217,.88);backdrop-filter:blur(14px)}
+  .capsule-nav a{color:var(--ink);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600}
+  .capsule-nav a:hover{background:var(--dark);color:#f3ead9;text-decoration:none}
+  .capsule-nav a.cta{background:var(--pink);color:#22101a}
+  .hero{text-align:left;max-width:1180px;margin:0 auto;padding:72px 22px 64px}
+  .hero h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(76px,15vw,168px);font-weight:500;line-height:.92;letter-spacing:-.04em}
+  .hero .role{font-size:clamp(24px,4vw,36px);margin-top:26px}
+  .info-card{margin-top:38px;background:var(--dark);color:#f3ead9;border-radius:26px;padding:26px 28px;display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;justify-content:space-between}
+  .info-card .meta{margin:0;color:#d8c9ab}
+  .info-card .contact{margin:0}
+  .info-card .contact a{background:var(--lime);color:#171a08;border-radius:999px;padding:10px 20px;font-weight:700}
+  .info-card .contact a::after{content:""}
+  .works-head{max-width:1180px;margin:0 auto;padding:10px 22px 0;display:flex;justify-content:space-between;align-items:baseline}
+  .works-head h2{font-family:Georgia,"Songti SC",serif;font-size:clamp(36px,6vw,64px);font-weight:500;margin:0}
+  .works-head span{color:var(--muted);font-size:14px}
+  #works{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px max(22px,calc((100vw - 1180px)/2 + 22px)) 64px;scrollbar-width:thin}
+  #works .work{flex:0 0 min(820px,88vw);scroll-snap-align:start;padding:0;background:transparent}
+  #works .work .wrap{max-width:none;padding:0}
+  .player{border-radius:26px;box-shadow:0 24px 60px rgba(36,29,18,.22)}
+  .resume{background:var(--bg-alt)}
+  footer{background:var(--dark);color:#d8c9ab}
+  footer a{color:#f3ead9}
 </style>
 </head>
 <body>
+<nav class="capsule-nav" aria-label="主导航">
+  <a href="#works">作品</a><a href="#resume">简历</a><a class="cta" href="mailto:2004046820@qq.com">联系我</a>
+</nav>
 <header class="hero">
-  <h1>高宁 <span class="en">Neil</span></h1>
+  <h1>高宁<br><span class="en">Neil</span></h1>
   <p class="role">短视频拍摄剪辑</p>
-  <p class="meta"><span>近 4 年摄影摄像经验</span><span>宝安</span><span>期望 10–15K</span></p>
-  <p class="contact"><a href="mailto:2004046820@qq.com">2004046820@qq.com</a></p>
+  <div class="info-card">
+    <p class="meta"><span>近 4 年摄影摄像经验</span><span>宝安</span><span>期望 10–15K</span></p>
+    <p class="contact"><a href="mailto:2004046820@qq.com">2004046820@qq.com</a></p>
+  </div>
 </header>
-<main id="works"></main>
+<div class="works-head"><h2>代表作品</h2><span>A1–A8 · 横向滑动 · 点击即播</span></div>
+<main id="works" aria-label="代表作品横向卡列"></main>
 
-<section class="resume" aria-label="简历">
+<section class="resume" id="resume" aria-label="简历">
   <div class="wrap">
     <h2>简历</h2>
     <p class="lead">高宁 Neil，<strong>短视频拍摄剪辑</strong>，近 4 年摄影摄像经验，现居宝安，期望 10–15K。</p>
